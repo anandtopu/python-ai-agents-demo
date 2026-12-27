@@ -1,4 +1,4 @@
-# Python AI Agents Demo
+# Python Multi-Agent AI Examples
 
 This is a teaching/demo repository for building **multi-agent** and **agentic workflows** in Python.
 
@@ -337,3 +337,10 @@ These are intentionally gitignored:
 
 - Do not commit secrets. Keep your API key only in `.env`.
 - If you ever paste a key into a tracked file or terminal log, rotate it in your provider dashboard.
+
+## Related projects
+
+- [LangGraph course](https://github.com/anandtopu/getting_started_with_langgraph): stateful agent workflows with 486 graded tasks
+- [Agent2Agent (A2A) course](https://github.com/anandtopu/getting_started_with_Agent2AgentProtocol): connect independent agents
+- [AI Agent Memory guide](https://github.com/anandtopu/AgentMemory): memory types explained with diagrams
+- [AgentLens](https://github.com/anandtopu/Teloscope): observability for AI agents
